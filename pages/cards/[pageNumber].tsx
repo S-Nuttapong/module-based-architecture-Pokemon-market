@@ -44,7 +44,7 @@ const POKEMON_MARKET_CARDS_META = {
  * @todo if the real time need, we may need to discuss with BE about the possibility to adopt web socket, then we may re-assess the rendering pattern again, atm, it is ISR (without revalidation) for web-vital and SEO benefit
  */
 export async function getStaticPaths() {
-  const getPageLists = (firstPagesToRender = 20) => {
+  const getPageLists = (firstPagesToRender = 3) => {
     const dummy = null;
     return Array(firstPagesToRender)
       .fill(dummy)
